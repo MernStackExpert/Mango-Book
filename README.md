@@ -1,36 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 📚 Mango Library
 
-## Getting Started
+A modern online book borrowing platform where users can explore, search, and borrow books seamlessly.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🚀 Live URL
+
+👉 https://your-live-link.vercel.app
+
+---
+
+## 🎯 Project Purpose
+
+Mango Library is designed to digitize the traditional library experience.
+Users can browse books, view details, and manage their profile with secure authentication.
+
+---
+
+## ✨ Key Features
+
+* 🔐 Authentication System (Email/Password + Google Login)
+* 📖 Browse All Books with Search & Category Filter
+* 📚 Featured Books Section on Homepage
+* 🔍 Book Details Page (Private Route)
+* 👤 User Profile (Private Route)
+* ✏️ Update Profile (Separate Route - Challenge)
+* 🎯 Responsive Design (Mobile, Tablet, Desktop)
+* 🎞️ Smooth Animation using Framer Motion
+* 🧾 Marquee Announcement Section
+* 🎨 Clean & Modern UI Design
+
+---
+
+## 🧠 Technologies Used
+
+* Next.js 16
+* Tailwind CSS
+* Better Auth
+* MongoDB
+* Framer Motion
+* React Icons
+* React Hot Toast
+
+---
+
+## 📂 Pages Overview
+
+| Page              | Description                                    |
+| ----------------- | ---------------------------------------------- |
+| `/`               | Home (Hero, Marquee, Featured, Extra Sections) |
+| `/books`          | All Books with Search & Filter                 |
+| `/books/[id]`     | Book Details (Private)                         |
+| `/login`          | User Login                                     |
+| `/register`       | User Registration                              |
+| `/profile`        | User Profile                                   |
+| `/profile/update` | Update Profile (Challenge)                     |
+
+---
+
+## 🔐 Environment Variables
+
+Create a `.env.local` file and add:
+
+```
+MONGODB_URI=your_mongodb_uri
+BETTER_AUTH_SECRET=your_secret
+BETTER_AUTH_URL=http://localhost:3000
+GOOGLE_CLIENT_ID=your_google_client_id
+GOOGLE_CLIENT_SECRET=your_google_client_secret
+NEXT_PUBLIC_AUTH_URL=http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## ⚙️ Installation & Setup
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+git clone https://github.com/your-username/mango-library.git
+cd mango-library
+npm install
+npm run dev
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📦 Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project is deployed on **Vercel**.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Make sure to:
 
-## Deploy on Vercel
+* Add environment variables
+* Set correct redirect URLs for Google Auth
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📌 Challenges Implemented
+
+* ✅ Update Profile Feature (Separate Route)
+* ✅ Category Filter System
+* ✅ Framer Motion Animation
+
+---
+
+## 📊 GitHub Commits
+
+✔ 10+ meaningful commits with clear messages
+
+---
+
+## 👨‍💻 Author
+
+Developed by **Your Name**
+
+---
+
+## 📄 License
+
+This project is for educational purposes.
